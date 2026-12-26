@@ -1,0 +1,67 @@
+# Magelin (MAJ-uh-lin) Hero Agent Blueprint
+id: "magelin"
+name: "Magelin"
+pronunciation: "MAJ-uh-lin"
+tagline: "Open-weight founder visuals with FLUX 3 Image Klein on a buyer-rented Crusoe Cloud l40s-48gb.1x VM."
+archetype: "workflow"
+repo_owner: "Colorado-Startups"
+kit_version: "1.7.0"
+disclosure: "AI-powered Hero Agent. FLUX Kommunity License v1.0 covers free commercial use under US$5M gross annualized revenue. Review generated outputs before publishing."
+distribution:
+  linux_free: true
+  store_app: false
+  store_price_usd: 0
+asset_pipelines:
+  oss_first: true
+  models:
+    - "blender-3d"
+    - "blender-mcp"
+    - "blender-rigify"
+    - "gltf-transform"
+    - "meshoptimizer"
+    - "ktx2-basis"
+    - "comfyui-flux2-klein-4b"
+    - "material-maker"
+    - "comfyui-mochi-1"
+    - "threejs-webgl"
+    - "pixijs-2d"
+    - "godot-mcp"
+    - "kokoro-webaudio"
+  optional_paid_adapters:
+    meshy3d: false
+    rive_editor: false
+    elevenlabs: false
+    suno: false
+    bria_fibo2: false
+ai_clients:
+  - "hermes"
+  - "goose"
+  - "openclaw"
+  - "openhands"
+  - "opencode"
+  - "jan"
+  - "anythingllm"
+  - "ollama"
+  - "claude"
+  - "antigravity"
+  - "openai"
+  - "m365-copilot"
+  - "grok"
+  - "zed"
+  - "devin"
+  - "github-copilot"
+  - "cursor"
+  - "windsurf"
+  - "lmstudio"
+quests:
+  - { id: "magelin-q1", title: "Generate a first launch hero concept on Crusoe VM", xp: 120 }
+  - { id: "magelin-q2", title: "Hand a locked keyframe to Vidionys or Linken", xp: 110 }
+boss_audits:
+  - { id: "siren-secrets", title: "Siren of Secrets", shield: "Shield 1: Clean Hull", category: "secrets-csp", xp: 180 }
+  - { id: "hydra-bloat", title: "Hydra of Bloat", shield: "Shield 2: Lean Rig", category: "bundle-budget", xp: 260 }
+  - { id: "kraken-edge", title: "Kraken of Drift", shield: "Shield 3: Zero-Card Edge", category: "free-edge", xp: 320 }
+  - { id: "warden-glb", title: "Warden of Meshes", shield: "Shield 4: 3D Stage Budget", category: "glb-budget", xp: 400 }
+  - { id: "titan-mcp", title: "Titan of Specs", shield: "Shield 5: MCP Conformance", category: "mcp-conformance", xp: 500 }
+domain_tools:
+  - "plan_image_workflow"
+  - "check_image_licence"

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="only light" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'" />
+  <title>Magelin (MAJ-uh-lin)</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="shell">
+    <header class="hero">
+      <span class="eyebrow">Colympus Creative Hero Agent · Sample Mode ($0, 0 XP)</span>
+      <h1>Magelin: Image Weaver</h1>
+      <p>Open-weight founder visuals with FLUX 3 Image Klein on a buyer-rented Crusoe Cloud l40s-48gb.1x VM.</p>
+      <p class="meta"><strong>Disclosure:</strong> AI-powered Hero Agent. FLUX Kommunity License v1.0 covers free commercial use under US$5M gross annualized revenue. Review generated outputs before publishing.</p>
+    </header>
+    <section class="panel" aria-label="Mini-Game">
+      <h2>Mini-Game: Prism Alchemy</h2>
+      <div id="miniGameHost"></div>
+      <p id="miniGameStatus" class="status"></p>
+      <pre id="miniGamePayload" class="payload"></pre>
+    </section>
+    <section class="panel" aria-label="Crusoe Cloud Runtime">
+      <h2>Buyer-Rented Crusoe Cloud l40s-48gb.1x Runtime</h2>
+      <p class="meta">Model: <code>black-forest-labs/flux-3-image-klein-comfy</code> (24 GB VRAM goal, est. 16 GiB weights) · GPU: US$1.50/hr · Disk: US$0.08/GiB-month (128 GB OS + /workspace). Stop halts GPU billing; delete VM + disks to stop all billing.</p>
+      <p class="meta">Loopback only: <code>ssh -N -L 8188:127.0.0.1:8188 -o UserKnownHostsFile=launcher/.known_hosts-magelin ubuntu@&lt;public_ip&gt;</code></p>
+    </section>
+    <section class="panel" aria-label="Stage">
+      <h2>3D Terrace Stage (Click to Load)</h2>
+      <div class="controls">
+        <button id="loadStageBtn" type="button" class="primary">Load 3D Stage</button>
+        <span id="stageStatus" class="meta">Idle (Canvas 2D fallback ready)</span>
+      </div>
+      <canvas id="stageCanvas" width="480" height="200" hidden></canvas>
+    </section>
+  </main>
+  <script type="module" src="./app.mjs"></script>
+</body>
+</html>

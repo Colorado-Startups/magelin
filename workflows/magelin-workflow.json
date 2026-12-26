@@ -1,0 +1,16 @@
+{
+  "schema": "colympus-workflow/1",
+  "agent": "magelin",
+  "name": "Magelin",
+  "model": "black-forest-labs/flux-3-image-klein-comfy",
+  "model_file": "flux-3-image-klein.safetensors",
+  "crusoe_vm_type": "l40s-48gb.1x",
+  "vram_goal_gb": 24,
+  "est_model_gib": 16,
+  "mini_game": "Prism Alchemy",
+  "licence_id": "flux-kommunity-1.0",
+  "ai_label_required": false,
+  "attribution_required": false,
+  "voice_cloning_default": false,
+  "verified_date": "2026-12-25"
+}

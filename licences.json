@@ -1,0 +1,24 @@
+{
+  "schema": "licences/1",
+  "package": "magelin",
+  "read": "2026-12-25",
+  "licences": [
+    {
+      "id": "flux-kommunity-1.0",
+      "name": "FLUX Kommunity License v1.0",
+      "class": "revenue-capped",
+      "version": "1.0",
+      "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy",
+      "source_read": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy 2026-12-25",
+      "commercial_model_use": true,
+      "commercial_outputs": true,
+      "revenue_cap_usd": 5000000,
+      "files": [
+        "flux-3-image-klein.safetensors"
+      ],
+      "terms": [
+        "Free commercial use under US$5M gross annualized revenue."
+      ]
+    }
+  ]
+}

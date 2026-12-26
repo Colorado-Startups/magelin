@@ -1,0 +1,47 @@
+{
+  "slug": "magelin",
+  "clientIds": [
+    "hermes",
+    "goose",
+    "openclaw",
+    "openhands",
+    "opencode",
+    "jan",
+    "anythingllm",
+    "ollama",
+    "claude",
+    "antigravity",
+    "openai",
+    "m365-copilot",
+    "grok",
+    "zed",
+    "devin",
+    "github-copilot",
+    "cursor",
+    "windsurf",
+    "lmstudio"
+  ],
+  "serverJson": {
+    "name": "io.github.Colorado-Startups/magelin",
+    "title": "Magelin",
+    "description": "Open-weight founder visuals with FLUX 3 Image Klein on a buyer-rented Crusoe Cloud l40s-48gb.1x VM.",
+    "version": "0.1.0",
+    "websiteUrl": "https://github.com/Colorado-Startups/magelin",
+    "repository": {
+      "url": "https://github.com/Colorado-Startups/magelin",
+      "source": "github"
+    },
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://magelin-mcp.{subdomain}.workers.dev/mcp",
+        "variables": {
+          "subdomain": {
+            "description": "Your Cloudflare Workers subdomain",
+            "isRequired": true
+          }
+        }
+      }
+    ]
+  }
+}
