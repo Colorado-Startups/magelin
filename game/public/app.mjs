@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: Apache-2.0
-// Pure Web Standards Brand v5.10.0 light-only Sample-Mode mini-game for Magelin.
+// Pure Web Standards Brand v6.1.0 light-only Sample-Mode mini-game for Magelin.
 const AGENT = {"slug":"magelin","name":"Magelin","modelId":"black-forest-labs/flux-3-image-klein-comfy","licenceId":"flux-kommunity-1.0","revenueCapUsd":5000000,"aiLabelRequired":false,"attributionRequired":false,"miniGame":"Prism Alchemy"};
 
 function el(tag, attrs = {}, text) {
