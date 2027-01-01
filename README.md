@@ -11,6 +11,7 @@ Open-weight founder visuals with FLUX 3 Image Klein on a buyer-rented Crusoe Clo
 | Licence | `flux-kommunity-1.0` (`revenue-capped`) |
 | Mini-Game | Prism Alchemy (Sample Mode `$0`, `0` XP) |
 | Prop | Prism Astrolabe Lens |
+| 3D Model | `game/public/magelin.glb` (`1,326,456` B, `15,679` tris, `Greeting`, `Dance`, `Battle` clips) |
 | Handoffs | vidionys, gameia, linken |
 
 ## Run checks
